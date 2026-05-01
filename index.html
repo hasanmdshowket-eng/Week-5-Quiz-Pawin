@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>40‑MCQ Quiz | Technology & Inventions | B2 First Exam</title>
+    <style>
+        :root {
+            --deep-navy: #030b15;
+            --navy: #081424;
+            --mid-blue: #0b1a30;
+            --card-bg: #0d1e38;
+            --card-border: #142c4a;
+            --accent-cyan: #009fc4;
+            --accent-bright: #35c5de;
+            --accent-light: #7cdbf0;
+            --accent-glow: #00bcd4;
+            --white: #f2f7fb;
+            --soft-white: #dae4ef;
+            --text-light: #bcc8d8;
+            --text-muted: #8595ad;
+            --gold: #e0b144;
+            --success: #20c997;
+            --warning: #ee8c2c;
+            --danger: #e64545;
+            --font-main: 'Times New Roman', 'Georgia', 'Cambria', 'Palatino Linotype', 'Book Antiqua', serif;
+            --font-mono: 'Courier New', 'Consolas', 'Monaco', 'Lucida Console', monospace;
+            --shadow-card: 0 4px 26px rgba(0, 120, 190, 0.09), 0 1px 4px rgba(0, 0, 0, 0.28);
+            --shadow-glow: 0 0 34px rgba(0, 159, 196, 0.13), 0 0 9px rgba(53, 197, 222, 0.18);
+            --shadow-elevated: 0 13px 42px rgba(0, 0, 0, 0.42), 0 2px 9px rgba(0, 140, 200, 0.10);
+            --radius-sm: 5px;
+            --radius-md: 10px;
+            --radius-lg: 16px;
+            --radius-xl: 22px;
+            --transition-fast: 0.17s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-smooth: 0.30s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+        body {
+            font-family: var(--font-main);
+            background: var(--deep-navy);
+            background-image:
+                radial-gradient(ellipse at 10% 6%, rgba(0, 130, 200, 0.11) 0%, transparent 52%),
+                radial-gradient(ellipse at 82% 80%, rgba(0, 159, 196, 0.07) 0%, transparent 48%),
+                radial-gradient(ellipse at 46% 46%, rgba(11, 26, 48, 0.65) 0%, var(--deep-navy) 100%);
+            min-height: 100vh;
+            color: var(--soft-white);
+            line-height: 1.56;
+            letter-spacing: 0.013em;
+            -webkit-font-smoothing: antialiased;
+            position: relative;
+            overflow-x: hidden;
+        }
+        .bg-shape {
+            position: fixed;
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.28;
+        }
+        .bg-hex1 {
+            top: -100px;
+            right: -70px;
+            width: 420px;
+            height: 480px;
+            border: 1.3px solid rgba(53, 197, 222, 0.09);
+            border-radius: 36% 32% 46% 26% / 33% 40% 31% 38%;
+            transform: rotate(16deg);
+            background: rgba(13, 30, 56, 0.20);
+            animation: floatHex 19s ease-in-out infinite;
+        }
+        .bg-hex2 {
+            bottom: -60px;
+            left: -45px;
+            width: 240px;
+            height: 270px;
+            border: 1px solid rgba(124, 219, 240, 0.07);
+            border-radius: 31% 36% 26% 40% / 38% 30% 36% 34%;
+            transform: rotate(-10deg);
+            background: rgba(8, 20, 36, 0.25);
+            animation: floatHex 23s ease-in-out infinite reverse;
+        }
+        .bg-dots1 {
+            top: 18%;
+            left: 3%;
+            width: 150px;
+            height: 150px;
+            background-image: radial-gradient(circle, rgba(124, 219, 240, 0.16) 1px, transparent 1px);
+            background-size: 19px 19px;
+            animation: subtleDrift 26s linear infinite;
+        }
+        .bg-dots2 {
+            bottom: 16%;
+            right: 5%;
+            width: 120px;
+            height: 120px;
+            background-image: radial-gradient(circle, rgba(53, 197, 222, 0.13) 0.8px, transparent 0.8px);
+            background-size: 22px 22px;
+        }
+        .bg-line1 {
+            top: 33%;
+            right: 0;
+            width: 170px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(0, 159, 196, 0.20), transparent);
+            animation: scanLine 8s ease-in-out infinite;
+        }
+        @keyframes floatHex {
+            0%,
+            100% {
+                transform: rotate(16deg) translate(0, 0);
+            }
+            25% {
+                transform: rotate(18deg) translate(12px, -16px);
+            }
+            50% {
+                transform: rotate(13deg) translate(-9px, -28px);
+            }
+            75% {
+                transform: rotate(17deg) translate(-14px, -7px);
+            }
+        }
+        @keyframes subtleDrift {
+            0%,
+            100% {
+                transform: translate(0, 0);
+            }
+            50% {
+                transform: translate(16px, -10px);
+            }
+        }
+        @keyframes scanLine {
+            0%,
+            100% {
+                opacity: 0.22;
+                transform: translateY(0);
+            }
+            50% {
+                opacity: 0.70;
+                transform: translateY(-8px);
+            }
+        }
+        @keyframes pulseGlow {
+            0%,
+            100% {
+                box-shadow: 0 0 13px rgba(0, 159, 196, 0.16), 0 0 32px rgba(0, 159, 196, 0.04);
+            }
+            50% {
+                box-shadow: 0 0 24px rgba(0, 188, 212, 0.30), 0 0 46px rgba(0, 159, 196, 0.10);
+            }
+        }
+        @keyframes urgentPulse {
+            0%,
+            100% {
+                box-shadow: 0 0 16px rgba(230, 69, 69, 0.32);
+                border-color: rgba(230, 69, 69, 0.50);
+            }
+            50% {
+                box-shadow: 0 0 30px rgba(230, 69, 69, 0.60);
+                border-color: rgba(230, 69, 69, 0.88);
+            }
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(14px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes revealBar {
+            from {
+                width: 0%;
+            }
+            to {
+                width: var(--target-pct);
+            }
+        }
+
+        .app-container {
+            position: relative;
+            z-index: 1;
+            max-width: 1050px;
+            margin: 0 auto;
+            padding: 12px 16px 38px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            animation: fadeInUp 0.5s ease-out;
+        }
+
+        .top-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            background: rgba(13, 30, 56, 0.80);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-lg);
+            padding: 10px 18px;
+            box-shadow: var(--shadow-card);
+            position: sticky;
+            top: 6px;
+            z-index: 100;
+            backdrop-filter: blur(9px);
+            -webkit-backdrop-filter: blur(9px);
+        }
+        .top-left {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: var(--radius-md);
+            background: linear-gradient(135deg, #005f7d, #009fc4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #fff;
+            box-shadow: var(--shadow-glow);
+            flex-shrink: 0;
+        }
+        .top-title {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--white);
+            letter-spacing: 0.022em;
+            line-height: 1.2;
+        }
+        .top-subtitle {
+            font-size: 0.68rem;
+            color: var(--accent-light);
+            letter-spacing: 0.038em;
+            text-transform: uppercase;
+        }
+        .badge-group {
+            display: flex;
+            gap: 5px;
+            flex-wrap: wrap;
+        }
+        .badge {
+            font-size: 0.62rem;
+            font-weight: 600;
+            letter-spacing: 0.045em;
+            text-transform: uppercase;
+            padding: 3px 9px;
+            border-radius: 16px;
+            background: rgba(0, 159, 196, 0.09);
+            border: 1px solid rgba(0, 159, 196, 0.24);
+            color: var(--accent-light);
+            white-space: nowrap;
+        }
+        .badge.b2 {
+            background: rgba(224, 177, 68, 0.09);
+            border-color: rgba(224, 177, 68, 0.28);
+            color: var(--gold);
+        }
+        .timer-section {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            flex-shrink: 0;
+        }
+        .timer-circle {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: 3px solid var(--accent-cyan);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            box-shadow: 0 0 15px rgba(0, 159, 196, 0.18);
+            transition: all var(--transition-smooth);
+            background: rgba(7, 17, 30, 0.65);
+        }
+        .timer-circle.warning {
+            border-color: var(--warning);
+            box-shadow: 0 0 18px rgba(238, 140, 44, 0.32);
+            animation: pulseGlow 1.4s ease-in-out infinite;
+        }
+        .timer-circle.danger {
+            border-color: var(--danger);
+            box-shadow: 0 0 22px rgba(230, 69, 69, 0.42);
+            animation: urgentPulse 0.7s ease-in-out infinite;
+        }
+        .timer-display {
+            font-family: var(--font-mono);
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: 0.028em;
+        }
+        .timer-label {
+            font-size: 0.62rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .timer-ring {
+            position: absolute;
+            inset: -4px;
+            border-radius: 50%;
+            border: 1.5px dashed rgba(53, 197, 222, 0.14);
+            pointer-events: none;
+        }
+        .progress-dots {
+            display: flex;
+            gap: 4px;
+        }
+        .progress-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.10);
+            transition: all var(--transition-fast);
+        }
+        .progress-dot.done {
+            background: var(--accent-bright);
+            box-shadow: 0 0 6px rgba(53, 197, 222, 0.38);
+        }
+        .progress-dot.current {
+            background: #fff;
+            box-shadow: 0 0 9px rgba(255, 255, 255, 0.48);
+            animation: pulseGlow 2s ease-in-out infinite;
+        }
+
+        .info-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+        }
+        .info-field {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 0.78rem;
+            color: var(--text-light);
+            letter-spacing: 0.018em;
+        }
+        .info-field input {
+            font-family: var(--font-main);
+            font-size: 0.78rem;
+            padding: 5px 9px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--card-border);
+            background: var(--mid-blue);
+            color: #fff;
+            width: 140px;
+            transition: all var(--transition-fast);
+            letter-spacing: 0.018em;
+        }
+        .info-field input:focus {
+            outline: none;
+            border-color: var(--accent-cyan);
+            box-shadow: 0 0 8px rgba(0, 159, 196, 0.18);
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-lg);
+            padding: 16px 18px;
+            box-shadow: var(--shadow-card);
+            transition: all var(--transition-smooth);
+            position: relative;
+            overflow: hidden;
+        }
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--accent-cyan), var(--accent-bright), var(--accent-cyan), transparent);
+            opacity: 0.40;
+        }
+        .card:hover {
+            box-shadow: var(--shadow-elevated);
+            border-color: rgba(53, 197, 222, 0.28);
+        }
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            margin-bottom: 10px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid rgba(53, 197, 222, 0.11);
+        }
+        .card-icon {
+            width: 28px;
+            height: 28px;
+            border-radius: var(--radius-sm);
+            background: rgba(0, 159, 196, 0.10);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            flex-shrink: 0;
+        }
+        .card-title {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: var(--white);
+            letter-spacing: 0.016em;
+        }
+        .card-subtitle {
+            font-size: 0.66rem;
+            color: var(--accent-light);
+            letter-spacing: 0.028em;
+        }
+
+        .reading-passage {
+            font-size: 0.84rem;
+            line-height: 1.68;
+            color: var(--text-light);
+            max-height: 300px;
+            overflow-y: auto;
+            padding-right: 5px;
+            margin-bottom: 6px;
+            scroll-behavior: smooth;
+        }
+        .reading-passage::-webkit-scrollbar {
+            width: 3px;
+        }
+        .reading-passage::-webkit-scrollbar-track {
+            background: transparent;
+            border-radius: 7px;
+        }
+        .reading-passage::-webkit-scrollbar-thumb {
+            background: rgba(53, 197, 222, 0.24);
+            border-radius: 7px;
+        }
+        .reading-passage p {
+            margin-bottom: 9px;
+            text-indent: 1.3em;
+        }
+        .reading-passage p:first-child {
+            text-indent: 0;
+        }
+        .reading-passage .highlight {
+            color: var(--accent-bright);
+            font-weight: 600;
+            cursor: help;
+            border-bottom: 1px dotted rgba(53, 197, 222, 0.35);
+        }
+        .cloze-passage {
+            background: rgba(7, 17, 30, 0.45);
+            border: 1px solid rgba(53, 197, 222, 0.09);
+            border-radius: var(--radius-md);
+            padding: 12px 14px;
+            font-size: 0.82rem;
+            line-height: 1.68;
+            color: var(--text-light);
+            margin-bottom: 8px;
+            letter-spacing: 0.013em;
+        }
+        .cloze-gap {
+            display: inline-block;
+            width: 44px;
+            border-bottom: 2px dotted var(--accent-cyan);
+            text-align: center;
+            font-weight: 700;
+            color: var(--accent-bright);
+            margin: 0 2px;
+            letter-spacing: 0.028em;
+        }
+        .gap-num {
+            font-size: 0.64rem;
+            color: var(--accent-cyan);
+            font-family: var(--font-mono);
+            vertical-align: super;
+            margin-right: 1px;
+        }
+
+        .mcq-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            max-height: 380px;
+            overflow-y: auto;
+            padding-right: 3px;
+        }
+        .mcq-list::-webkit-scrollbar {
+            width: 3px;
+        }
+        .mcq-list::-webkit-scrollbar-track {
+            background: transparent;
+            border-radius: 5px;
+        }
+        .mcq-list::-webkit-scrollbar-thumb {
+            background: rgba(53, 197, 222, 0.20);
+            border-radius: 5px;
+        }
+        .mcq-item {
+            background: rgba(13, 30, 56, 0.40);
+            border: 1px solid rgba(53, 197, 222, 0.09);
+            border-radius: var(--radius-md);
+            padding: 7px 11px;
+            transition: all var(--transition-fast);
+        }
+        .mcq-item:hover {
+            border-color: rgba(53, 197, 222, 0.25);
+            background: rgba(13, 33, 58, 0.50);
+        }
+        .mcq-stem {
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 3px;
+            font-size: 0.77rem;
+            letter-spacing: 0.011em;
+        }
+        .mcq-options {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+        .mcq-option {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 3px 6px;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+            font-size: 0.74rem;
+            color: var(--text-light);
+        }
+        .mcq-option:hover {
+            background: rgba(0, 159, 196, 0.05);
+            color: #fff;
+        }
+        .mcq-option input[type="radio"] {
+            accent-color: var(--accent-cyan);
+            width: 13px;
+            height: 13px;
+            cursor: pointer;
+        }
+        .mcq-option.selected {
+            background: rgba(0, 159, 196, 0.10);
+            color: #fff;
+            border: 1px solid rgba(53, 197, 222, 0.22);
+        }
+
+        .gap-select-row {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin: 3px 0;
+            font-size: 0.78rem;
+            color: var(--text-light);
+            flex-wrap: wrap;
+        }
+        .gap-select-row select {
+            font-family: var(--font-main);
+            font-size: 0.74rem;
+            padding: 4px 7px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--card-border);
+            background: var(--mid-blue);
+            color: #fff;
+            cursor: pointer;
+            transition: all var(--transition-fast);
+            width: 60px;
+        }
+        .gap-select-row select:focus {
+            outline: none;
+            border-color: var(--accent-cyan);
+            box-shadow: 0 0 6px rgba(0, 159, 196, 0.22);
+        }
+        .options-ref-box {
+            background: rgba(7, 17, 30, 0.40);
+            border: 1px solid rgba(53, 197, 222, 0.12);
+            border-radius: var(--radius-md);
+            padding: 10px 13px;
+            font-size: 0.72rem;
+            color: var(--text-light);
+            margin: 8px 0;
+            line-height: 1.6;
+            letter-spacing: 0.012em;
+        }
+        .options-ref-box strong {
+            color: var(--accent-light);
+            letter-spacing: 0.03em;
+        }
+
+        .mini-graph {
+            margin: 8px 0;
+        }
+        .mini-bar-row {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            margin-bottom: 4px;
+            font-size: 0.66rem;
+        }
+        .mini-bar-label {
+            width: 70px;
+            text-align: right;
+            color: var(--text-muted);
+            flex-shrink: 0;
+            letter-spacing: 0.018em;
+        }
+        .mini-bar-track {
+            flex: 1;
+            height: 11px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        .mini-bar-fill {
+            height: 100%;
+            border-radius: 5px;
+            background: linear-gradient(90deg, #006d8e, var(--accent-cyan));
+            animation: revealBar 0.85s ease-out forwards;
+        }
+        .mini-bar-val {
+            width: 38px;
+            font-family: var(--font-mono);
+            font-size: 0.64rem;
+            color: var(--accent-light);
+            flex-shrink: 0;
+        }
+        .callout {
+            background: rgba(224, 177, 68, 0.05);
+            border-left: 3px solid var(--gold);
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+            padding: 7px 11px;
+            margin: 7px 0;
+            font-size: 0.72rem;
+            color: var(--gold);
+            font-style: italic;
+        }
+        .callout strong {
+            color: #fff;
+            font-style: normal;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-family: var(--font-main);
+            font-size: 0.82rem;
+            font-weight: 600;
+            letter-spacing: 0.022em;
+            padding: 9px 18px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all var(--transition-smooth);
+            border: none;
+            text-transform: uppercase;
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #005f7d, #0098bc);
+            color: #fff;
+            box-shadow: 0 3px 14px rgba(0, 130, 190, 0.26);
+        }
+        .btn-primary:hover {
+            box-shadow: 0 5px 22px rgba(0, 159, 196, 0.42);
+            transform: translateY(-1px);
+        }
+        .btn-primary:active {
+            transform: translateY(0);
+            box-shadow: 0 2px 9px rgba(0, 130, 190, 0.20);
+        }
+        .btn-outline {
+            background: transparent;
+            border: 1.3px solid rgba(53, 197, 222, 0.40);
+            color: var(--accent-light);
+        }
+        .btn-outline:hover {
+            border-color: var(--accent-bright);
+            background: rgba(0, 159, 196, 0.06);
+            color: #fff;
+        }
+        .btn-download {
+            background: linear-gradient(135deg, #176f42, #20c997);
+            color: #fff;
+            box-shadow: 0 3px 14px rgba(32, 201, 151, 0.22);
+        }
+        .btn-download:hover {
+            box-shadow: 0 5px 24px rgba(32, 201, 151, 0.40);
+            transform: translateY(-1px);
+        }
+        .btn:disabled {
+            opacity: 0.38;
+            cursor: not-allowed;
+            pointer-events: none;
+            filter: grayscale(22%);
+        }
+
+        .results-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 200;
+            background: rgba(3, 11, 21, 0.84);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            align-items: center;
+            justify-content: center;
+        }
+        .results-overlay.active {
+            display: flex;
+        }
+        .results-card {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius-xl);
+            padding: 24px 26px;
+            max-width: 540px;
+            width: 90%;
+            box-shadow: var(--shadow-elevated);
+            text-align: center;
+            animation: fadeInUp 0.42s ease-out;
+            max-height: 88vh;
+            overflow-y: auto;
+        }
+        .results-score {
+            font-size: 3.2rem;
+            font-weight: 700;
+            color: var(--accent-bright);
+            font-family: var(--font-mono);
+            letter-spacing: 0.018em;
+            margin: 6px 0;
+        }
+        .results-grade {
+            font-size: 1.1rem;
+            font-weight: 600;
+            letter-spacing: 0.028em;
+            margin-bottom: 8px;
+        }
+        .results-detail {
+            font-size: 0.74rem;
+            color: var(--text-muted);
+            margin-bottom: 3px;
+            line-height: 1.4;
+        }
+        .results-bar-track {
+            width: 100%;
+            height: 7px;
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 4px;
+            margin: 12px 0;
+            overflow: hidden;
+        }
+        .results-bar-fill {
+            height: 100%;
+            border-radius: 4px;
+            background: linear-gradient(90deg, var(--accent-cyan), var(--success));
+            transition: width 1s ease-out;
+            box-shadow: 0 0 10px rgba(32, 201, 151, 0.30);
+        }
+        .section-breakdown {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+            justify-content: center;
+            margin: 7px 0;
+        }
+        .section-chip {
+            font-size: 0.66rem;
+            padding: 3px 9px;
+            border-radius: 13px;
+            background: rgba(0, 159, 196, 0.07);
+            border: 1px solid rgba(53, 197, 222, 0.16);
+            color: var(--text-light);
+            letter-spacing: 0.018em;
+        }
+        .section-chip.correct {
+            border-color: rgba(32, 201, 151, 0.35);
+            color: var(--success);
+        }
+        .section-chip.incorrect {
+            border-color: rgba(230, 69, 69, 0.30);
+            color: var(--danger);
+        }
+
+        .text-muted {
+            color: var(--text-muted);
+            font-size: 0.66rem;
+        }
+        .mt-2 {
+            margin-top: 7px;
+        }
+        .mt-3 {
+            margin-top: 11px;
+        }
+        .mb-2 {
+            margin-bottom: 7px;
+        }
+        .flex-between {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 7px;
+        }
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+
+        @media (max-width: 780px) {
+            .top-bar {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .timer-section {
+                align-self: flex-end;
+            }
+            .info-row {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .info-field input {
+                width: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-shape bg-hex1"></div>
+    <div class="bg-shape bg-hex2"></div>
+    <div class="bg-shape bg-dots1"></div>
+    <div class="bg-shape bg-dots2"></div>
+    <div class="bg-shape bg-line1"></div>
+
+    <div class="app-container" id="appContainer">
+        <!-- TOP BAR -->
+        <header class="top-bar" id="topBar">
+            <div class="top-left">
+                <div class="logo-icon">⚡</div>
+                <div>
+                    <div class="top-title">40‑MCQ Quiz · B2 First Skills</div>
+                    <div class="top-subtitle">Technology & Inventions</div>
+                </div>
+                <div class="badge-group">
+                    <span class="badge">CEFR B2</span>
+                    <span class="badge b2">FCE First</span>
+                    <span class="badge">25 min</span>
+                </div>
+            </div>
+            <div class="timer-section">
+                <span class="timer-label">Time<br>Left</span>
+                <div class="timer-circle" id="timerCircle">
+                    <div class="timer-ring"></div>
+                    <span class="timer-display" id="timerDisplay">25:00</span>
+                </div>
+                <div class="progress-dots" id="progressDots">
+                    <span class="progress-dot current" title="Section 1"></span>
+                    <span class="progress-dot" title="Section 2"></span>
+                    <span class="progress-dot" title="Section 3"></span>
+                    <span class="progress-dot" title="Section 4"></span>
+                    <span class="progress-dot" title="Section 5"></span>
+                </div>
+            </div>
+        </header>
+
+        <!-- STUDENT INFO -->
+        <div class="card" id="infoCard">
+            <div class="info-row">
+                <div class="info-field"><strong>Name:</strong> <input type="text" id="studentName" placeholder="Enter your name" maxlength="60"></div>
+                <div class="info-field"><strong>Class:</strong> <input type="text" id="studentClass" placeholder="e.g., 8B" maxlength="20"></div>
+                <div class="info-field"><strong>Date:</strong> <input type="date" id="studentDate"></div>
+            </div>
+        </div>
+
+        <!-- SECTION 1: Cloze -->
+        <div class="card" id="sec1Card">
+            <div class="card-header"><div class="card-icon">📖</div><div><div class="card-title">Section 1: Multiple‑Choice Cloze (Q1–8)</div><div class="card-subtitle">The portable power revolution</div></div></div>
+            <div class="cloze-passage">
+                <strong>The portable power revolution</strong><br>
+                From smartphones to electric cars, our lives <span class="gap-num">1</span><span class="cloze-gap">___</span> on reliable batteries. The lithium‑ion battery, <span class="gap-num">2</span><span class="cloze-gap">___</span> was first commercialised in the 1990s, now dominates the market. Research into solid‑state batteries promises even greater energy density and safety. One key challenge that engineers face is how to <span class="gap-num">3</span><span class="cloze-gap">___</span> the risk of overheating. Another is to source the raw materials <span class="gap-num">4</span><span class="cloze-gap">___</span> without harming the environment. If these hurdles can be <span class="gap-num">5</span><span class="cloze-gap">___</span>, we could see a future where electric planes and long‑lasting medical implants become <span class="gap-num">6</span><span class="cloze-gap">___</span>. However, there is still a long way to go before such advances are <span class="gap-num">7</span><span class="cloze-gap">___</span> available. Investors, <span class="gap-num">8</span><span class="cloze-gap">___</span>, remain optimistic about the sector's potential.
+            </div>
+            <ol class="mcq-list" id="sec1McqList">
+                <li class="mcq-item" data-q="Q1"><div class="mcq-stem">1.</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q1" value="A"> A) depend</label><label class="mcq-option"><input type="radio" name="Q1" value="B"> B) rely</label><label class="mcq-option"><input type="radio" name="Q1" value="C"> C) trust</label><label class="mcq-option"><input type="radio" name="Q1" value="D"> D) base</label></div></li>
+                <li class="mcq-item" data-q="Q2"><div class="mcq-stem">2.</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q2" value="A"> A) what</label><label class="mcq-option"><input type="radio" name="Q2" value="B"> B) that</label><label class="mcq-option"><input type="radio" name="Q2" value="C"> C) which</label><label class="mcq-option"><input type="radio" name="Q2" value="D"> D) where</label></div></li>
+                <li class="mcq-item" data-q="Q3"><div class="mcq-stem">3.</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q3" value="A"> A) decrease</label><label class="mcq-option"><input type="radio" name="Q3" value="B"> B) lower</label><label class="mcq-option"><input type="radio" name="Q3" value="C"> C) cut</label><label class="mcq-option"><input type="radio" name="Q3" value="D"> D) minimise</label></div></li>
+                <li class="mcq-item" data-q="Q4"><div class="mcq-stem">4.</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q4" value="A"> A) sustainably</label><label class="mcq-option"><input type="radio" name="Q4" value="B"> B) sustainable</label><label class="mcq-option"><input type="radio" name="Q4" value="C"> C) sustain</label><label class="mcq-option"><input type="radio" name="Q4" value="D"> D) sustained</label></div></li>
+                <li class="mcq-item" data-q="Q5"><div class="mcq-stem">5.</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q5" value="A"> A) overcome</label><label class="mcq-option"><input type="radio" name="Q5" value="B"> B) passed</label><label class="mcq-option"><input type="radio" name="Q5" value="C"> C) crossed</label><label class="mcq-option"><input type="radio" name="Q5" value="D"> D) overtaken</label></div></li>
+                <li class="mcq-item" data-q="Q6"><div class="mcq-stem">6.</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q6" value="A"> A) truth</label><label class="mcq-option"><input type="radio" name="Q6" value="B"> B) reality</label><label class="mcq-option"><input type="radio" name="Q6" value="C"> C) real</label><label class="mcq-option"><input type="radio" name="Q6" value="D"> D) realistic</label></div></li>
+                <li class="mcq-item" data-q="Q7"><div class="mcq-stem">7.</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q7" value="A"> A) largely</label><label class="mcq-option"><input type="radio" name="Q7" value="B"> B) widely</label><label class="mcq-option"><input type="radio" name="Q7" value="C"> C) greatly</label><label class="mcq-option"><input type="radio" name="Q7" value="D"> D) highly</label></div></li>
+                <li class="mcq-item" data-q="Q8"><div class="mcq-stem">8.</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q8" value="A"> A) furthermore</label><label class="mcq-option"><input type="radio" name="Q8" value="B"> B) although</label><label class="mcq-option"><input type="radio" name="Q8" value="C"> C) therefore</label><label class="mcq-option"><input type="radio" name="Q8" value="D"> D) nonetheless</label></div></li>
+            </ol>
+            <div class="mini-graph">
+                <div class="card-subtitle" style="margin-bottom:3px;">📊 Battery Technology Energy Density (Wh/kg) — Illustrative</div>
+                <div class="mini-bar-row"><span class="mini-bar-label">Lead‑Acid</span><div class="mini-bar-track"><div class="mini-bar-fill" style="--target-pct:18%;width:18%;"></div></div><span class="mini-bar-val">~35</span></div>
+                <div class="mini-bar-row"><span class="mini-bar-label">NiMH</span><div class="mini-bar-track"><div class="mini-bar-fill" style="--target-pct:35%;width:35%;background:linear-gradient(90deg,#006d8e,#35c5de);"></div></div><span class="mini-bar-val">~70</span></div>
+                <div class="mini-bar-row"><span class="mini-bar-label">Lithium‑ion</span><div class="mini-bar-track"><div class="mini-bar-fill" style="--target-pct:62%;width:62%;background:linear-gradient(90deg,#005f7d,#00bcd4);"></div></div><span class="mini-bar-val">~150</span></div>
+                <div class="mini-bar-row"><span class="mini-bar-label">Solid‑State</span><div class="mini-bar-track"><div class="mini-bar-fill" style="--target-pct:85%;width:85%;background:linear-gradient(90deg,#006d8e,#7cdbf0);"></div></div><span class="mini-bar-val">~400</span></div>
+                <p class="text-muted mt-2">*Projected values for emerging solid‑state technology.</p>
+            </div>
+        </div>
+
+        <!-- SECTION 2: Lexical/Grammatical -->
+        <div class="card" id="sec2Card">
+            <div class="card-header"><div class="card-icon">📝</div><div><div class="card-title">Section 2: Lexical/Grammatical Multiple‑Choice (Q9–18)</div><div class="card-subtitle">Choose the correct option to complete each sentence.</div></div></div>
+            <ol class="mcq-list" id="sec2McqList" style="max-height:420px;">
+                <li class="mcq-item" data-q="Q9"><div class="mcq-stem">9. The engineer suggested ______ a prototype before the final design.</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q9" value="A"> A) to build</label><label class="mcq-option"><input type="radio" name="Q9" value="B"> B) building</label><label class="mcq-option"><input type="radio" name="Q9" value="C"> C) we build</label><label class="mcq-option"><input type="radio" name="Q9" value="D"> D) both B and C are possible</label></div></li>
+                <li class="mcq-item" data-q="Q10"><div class="mcq-stem">10. It's no ______ trying to repair the screen yourself; you might damage it further.</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q10" value="A"> A) point</label><label class="mcq-option"><input type="radio" name="Q10" value="B"> B) use</label><label class="mcq-option"><input type="radio" name="Q10" value="C"> C) worth</label><label class="mcq-option"><input type="radio" name="Q10" value="D"> D) good</label></div></li>
+                <li class="mcq-item" data-q="Q11"><div class="mcq-stem">11. The new app enables users ______ their expenses more efficiently.</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q11" value="A"> A) tracking</label><label class="mcq-option"><input type="radio" name="Q11" value="B"> B) track</label><label class="mcq-option"><input type="radio" name="Q11" value="C"> C) to track</label><label class="mcq-option"><input type="radio" name="Q11" value="D"> D) tracked</label></div></li>
+                <li class="mcq-item" data-q="Q12"><div class="mcq-stem">12. I wish my laptop ______ so heavy – it's tiring to carry.</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q12" value="A"> A) hadn't been</label><label class="mcq-option"><input type="radio" name="Q12" value="B"> B) isn't</label><label class="mcq-option"><input type="radio" name="Q12" value="C"> C) weren't</label><label class="mcq-option"><input type="radio" name="Q12" value="D"> D) won't be</label></div></li>
+                <li class="mcq-item" data-q="Q13"><div class="mcq-stem">13. By the time the new software is released, the team ______ on it for two years.</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q13" value="A"> A) will work</label><label class="mcq-option"><input type="radio" name="Q13" value="B"> B) will have been working</label><label class="mcq-option"><input type="radio" name="Q13" value="C"> C) has worked</label><label class="mcq-option"><input type="radio" name="Q13" value="D"> D) worked</label></div></li>
+                <li class="mcq-item" data-q="Q14"><div class="mcq-stem">14. The company had to delay the launch, ______ was disappointing for its investors.</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q14" value="A"> A) that</label><label class="mcq-option"><input type="radio" name="Q14" value="B"> B) which</label><label class="mcq-option"><input type="radio" name="Q14" value="C"> C) what</label><label class="mcq-option"><input type="radio" name="Q14" value="D"> D) this</label></div></li>
+                <li class="mcq-item" data-q="Q15"><div class="mcq-stem">15. ______ the high cost, the device remains popular among early adopters.</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q15" value="A"> A) Although</label><label class="mcq-option"><input type="radio" name="Q15" value="B"> B) Despite</label><label class="mcq-option"><input type="radio" name="Q15" value="C"> C) In spite</label><label class="mcq-option"><input type="radio" name="Q15" value="D"> D) Even though</label></div></li>
+                <li class="mcq-item" data-q="Q16"><div class="mcq-stem">16. It is essential that all data ______ encrypted before transmission.</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q16" value="A"> A) is</label><label class="mcq-option"><input type="radio" name="Q16" value="B"> B) be</label><label class="mcq-option"><input type="radio" name="Q16" value="C"> C) was</label><label class="mcq-option"><input type="radio" name="Q16" value="D"> D) being</label></div></li>
+                <li class="mcq-item" data-q="Q17"><div class="mcq-stem">17. Only when the test results are back ______ a decision be made.</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q17" value="A"> A) will</label><label class="mcq-option"><input type="radio" name="Q17" value="B"> B) can</label><label class="mcq-option"><input type="radio" name="Q17" value="C"> C) we will</label><label class="mcq-option"><input type="radio" name="Q17" value="D"> D) we can</label></div></li>
+                <li class="mcq-item" data-q="Q18"><div class="mcq-stem">18. Hardly ______ the laboratory when the fire alarm went off.</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q18" value="A"> A) had we entered</label><label class="mcq-option"><input type="radio" name="Q18" value="B"> B) we had entered</label><label class="mcq-option"><input type="radio" name="Q18" value="C"> C) did we enter</label><label class="mcq-option"><input type="radio" name="Q18" value="D"> D) we entered</label></div></li>
+            </ol>
+        </div>
+
+        <!-- SECTION 3: Reading Comp 1 -->
+        <div class="card" id="sec3Card">
+            <div class="card-header"><div class="card-icon">📰</div><div><div class="card-title">Section 3: Reading Comprehension 1 (Q19–24)</div><div class="card-subtitle">Can artificial intelligence be truly creative?</div></div></div>
+            <div class="reading-passage">
+                <p><strong>Can artificial intelligence be truly creative?</strong></p>
+                <p>In 2018, an AI‑generated portrait sold for $432,500 at auction. The painting, titled <em>Edmond de Belamy</em>, was created by an algorithm that had analysed thousands of historical artworks. This event sparked a heated debate: can a machine ever be genuinely creative, or does it merely remix human ideas?</p>
+                <p>Proponents of AI art argue that creativity is not a magical human trait but a <span class="highlight">process of combining existing elements in novel ways</span>—something machines can do extremely well. Indeed, AI has written poetry, composed music and designed fashion collections that critics have struggled to distinguish from human‑made work.</p>
+                <p>Sceptics, however, insist that true creativity requires intention, emotion and a personal connection to the world—qualities that algorithms lack. They point out that AI does not feel joy or sorrow; it simply identifies patterns. Moreover, AI systems often <span class="highlight">reproduce biases</span> present in their training data, raising ethical concerns.</p>
+                <p>Despite the controversy, the commercial art world is embracing the technology. Galleries now exhibit AI art, and some artists use algorithms as a tool rather than a replacement. As one digital artist puts it, <em>"AI is just another medium, like paint or clay. The creativity still comes from the human who guides it."</em></p>
+            </div>
+            <div class="mini-graph" style="margin:6px 0;">
+                <div class="card-subtitle" style="margin-bottom:3px;">📈 AI Art Auction Market Growth (Illustrative, USD Millions)</div>
+                <div class="mini-bar-row"><span class="mini-bar-label">2018</span><div class="mini-bar-track"><div class="mini-bar-fill" style="--target-pct:8%;width:8%;"></div></div><span class="mini-bar-val">$0.4M</span></div>
+                <div class="mini-bar-row"><span class="mini-bar-label">2020</span><div class="mini-bar-track"><div class="mini-bar-fill" style="--target-pct:22%;width:22%;background:linear-gradient(90deg,#005f7d,#35c5de);"></div></div><span class="mini-bar-val">$1.2M</span></div>
+                <div class="mini-bar-row"><span class="mini-bar-label">2022</span><div class="mini-bar-track"><div class="mini-bar-fill" style="--target-pct:48%;width:48%;background:linear-gradient(90deg,#006d8e,#00bcd4);"></div></div><span class="mini-bar-val">$2.8M</span></div>
+                <div class="mini-bar-row"><span class="mini-bar-label">2024</span><div class="mini-bar-track"><div class="mini-bar-fill" style="--target-pct:75%;width:75%;background:linear-gradient(90deg,#005f7d,#7cdbf0);"></div></div><span class="mini-bar-val">$4.5M</span></div>
+            </div>
+            <ol class="mcq-list" id="sec3McqList" style="max-height:320px;">
+                <li class="mcq-item" data-q="Q19"><div class="mcq-stem">19. What is the main topic of the text?</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q19" value="A"> A) The history of portrait painting</label><label class="mcq-option"><input type="radio" name="Q19" value="B"> B) The high cost of artworks at auction</label><label class="mcq-option"><input type="radio" name="Q19" value="C"> C) Whether AI can be considered creative</label><label class="mcq-option"><input type="radio" name="Q19" value="D"> D) How to train an algorithm to paint</label></div></li>
+                <li class="mcq-item" data-q="Q20"><div class="mcq-stem">20. The word 'it' in line 7 refers to:</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q20" value="A"> A) the portrait</label><label class="mcq-option"><input type="radio" name="Q20" value="B"> B) the auction</label><label class="mcq-option"><input type="radio" name="Q20" value="C"> C) an algorithm</label><label class="mcq-option"><input type="radio" name="Q20" value="D"> D) human creativity</label></div></li>
+                <li class="mcq-item" data-q="Q21"><div class="mcq-stem">21. According to sceptics, what essential quality does AI lack?</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q21" value="A"> A) The ability to identify patterns</label><label class="mcq-option"><input type="radio" name="Q21" value="B"> B) A personal and emotional connection</label><label class="mcq-option"><input type="radio" name="Q21" value="C"> C) Access to training data</label><label class="mcq-option"><input type="radio" name="Q21" value="D"> D) The capacity to produce novel works</label></div></li>
+                <li class="mcq-item" data-q="Q22"><div class="mcq-stem">22. What concern about AI art is mentioned in the text?</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q22" value="A"> A) It is too expensive to produce.</label><label class="mcq-option"><input type="radio" name="Q22" value="B"> B) It may reflect existing prejudices.</label><label class="mcq-option"><input type="radio" name="Q22" value="C"> C) It is always easy to identify as machine‑made.</label><label class="mcq-option"><input type="radio" name="Q22" value="D"> D) It is replacing all human artists.</label></div></li>
+                <li class="mcq-item" data-q="Q23"><div class="mcq-stem">23. The digital artist quoted compares AI to:</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q23" value="A"> A) a paintbrush or clay</label><label class="mcq-option"><input type="radio" name="Q23" value="B"> B) a human brain</label><label class="mcq-option"><input type="radio" name="Q23" value="C"> C) a famous painter</label><label class="mcq-option"><input type="radio" name="Q23" value="D"> D) a complex machine</label></div></li>
+                <li class="mcq-item" data-q="Q24"><div class="mcq-stem">24. What is the writer's overall tone?</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q24" value="A"> A) Aggressive</label><label class="mcq-option"><input type="radio" name="Q24" value="B"> B) Humorous</label><label class="mcq-option"><input type="radio" name="Q24" value="C"> C) Balanced and informative</label><label class="mcq-option"><input type="radio" name="Q24" value="D"> D) Completely opposed to AI</label></div></li>
+            </ol>
+        </div>
+
+        <!-- SECTION 4: Reading Comp 2 -->
+        <div class="card" id="sec4Card">
+            <div class="card-header"><div class="card-icon">🚁</div><div><div class="card-title">Section 4: Reading Comprehension 2 (Q25–30)</div><div class="card-subtitle">Drone delivery: the future of online shopping?</div></div></div>
+            <div class="reading-passage">
+                <p><strong>Drone delivery: the future of online shopping?</strong></p>
+                <p>The idea of receiving a package within minutes of ordering has moved closer to reality with the development of delivery drones. Several logistics companies have been testing small unmanned aircraft capable of carrying parcels up to 2.5 kilograms. In rural areas of Rwanda, drones already transport vital medical supplies across difficult terrain. The technology promises to <span class="highlight">slash delivery times</span>, reduce road traffic and lower carbon emissions when powered by electricity.</p>
+                <p>Yet significant obstacles remain. Regulations in most countries prohibit drones from flying beyond visual line of sight, making large‑scale operations impossible. Safety is another issue; a malfunction could send a drone crashing onto pedestrians or property. There are also privacy concerns, as delivery drones are inevitably equipped with cameras. The noise generated by a fleet of drones buzzing over residential neighbourhoods would likely upset residents.</p>
+                <p>In response, companies are developing quieter propellers and sophisticated crash‑avoidance systems. They are also working with aviation authorities to create <span class="highlight">"sky highways"</span> where drones can operate safely alongside commercial aircraft. While a world where drones deliver your morning coffee may still be years away, the first steps have already been taken.</p>
+            </div>
+            <div class="mini-graph" style="margin:6px 0;">
+                <div class="card-subtitle" style="margin-bottom:3px;">📊 Drone Delivery — Key Concerns Survey (% of Respondents)</div>
+                <div class="mini-bar-row"><span class="mini-bar-label">Safety</span><div class="mini-bar-track"><div class="mini-bar-fill" style="--target-pct:78%;width:78%;"></div></div><span class="mini-bar-val">78%</span></div>
+                <div class="mini-bar-row"><span class="mini-bar-label">Privacy</span><div class="mini-bar-track"><div class="mini-bar-fill" style="--target-pct:65%;width:65%;background:linear-gradient(90deg,#005f7d,#35c5de);"></div></div><span class="mini-bar-val">65%</span></div>
+                <div class="mini-bar-row"><span class="mini-bar-label">Noise</span><div class="mini-bar-track"><div class="mini-bar-fill" style="--target-pct:52%;width:52%;background:linear-gradient(90deg,#006d8e,#00bcd4);"></div></div><span class="mini-bar-val">52%</span></div>
+                <div class="mini-bar-row"><span class="mini-bar-label">Regulation</span><div class="mini-bar-track"><div class="mini-bar-fill" style="--target-pct:70%;width:70%;background:linear-gradient(90deg,#005f7d,#7cdbf0);"></div></div><span class="mini-bar-val">70%</span></div>
+                <p class="text-muted mt-2">*Illustrative data based on industry surveys.</p>
+            </div>
+            <ol class="mcq-list" id="sec4McqList" style="max-height:320px;">
+                <li class="mcq-item" data-q="Q25"><div class="mcq-stem">25. The text mentions that delivery drones in Rwanda are used for:</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q25" value="A"> A) delivering coffee</label><label class="mcq-option"><input type="radio" name="Q25" value="B"> B) sending medical items</label><label class="mcq-option"><input type="radio" name="Q25" value="C"> C) transporting passengers</label><label class="mcq-option"><input type="radio" name="Q25" value="D"> D) dropping off online orders</label></div></li>
+                <li class="mcq-item" data-q="Q26"><div class="mcq-stem">26. According to the text, one advantage of delivery drones is:</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q26" value="A"> A) they can carry items of any weight</label><label class="mcq-option"><input type="radio" name="Q26" value="B"> B) they are completely silent</label><label class="mcq-option"><input type="radio" name="Q26" value="C"> C) they could decrease road traffic</label><label class="mcq-option"><input type="radio" name="Q26" value="D"> D) they require no maintenance</label></div></li>
+                <li class="mcq-item" data-q="Q27"><div class="mcq-stem">27. The phrase 'beyond visual line of sight' means:</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q27" value="A"> A) within the pilot's view</label><label class="mcq-option"><input type="radio" name="Q27" value="B"> B) outside buildings</label><label class="mcq-option"><input type="radio" name="Q27" value="C"> C) where the operator cannot see the drone</label><label class="mcq-option"><input type="radio" name="Q27" value="D"> D) only at night</label></div></li>
+                <li class="mcq-item" data-q="Q28"><div class="mcq-stem">28. Which is NOT mentioned as a problem facing drone deliveries?</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q28" value="A"> A) noise pollution</label><label class="mcq-option"><input type="radio" name="Q28" value="B"> B) battery life limitations</label><label class="mcq-option"><input type="radio" name="Q28" value="C"> C) safety risks</label><label class="mcq-option"><input type="radio" name="Q28" value="D"> D) privacy invasion</label></div></li>
+                <li class="mcq-item" data-q="Q29"><div class="mcq-stem">29. What are companies doing to address the challenges?</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q29" value="A"> A) halting all drone tests</label><label class="mcq-option"><input type="radio" name="Q29" value="B"> B) developing quieter components and avoidance systems</label><label class="mcq-option"><input type="radio" name="Q29" value="C"> C) removing cameras from drones</label><label class="mcq-option"><input type="radio" name="Q29" value="D"> D) using only small drones</label></div></li>
+                <li class="mcq-item" data-q="Q30"><div class="mcq-stem">30. The writer suggests that widespread drone delivery:</div><div class="mcq-options"><label class="mcq-option"><input type="radio" name="Q30" value="A"> A) will happen within a few months</label><label class="mcq-option"><input type="radio" name="Q30" value="B"> B) is already common in cities</label><label class="mcq-option"><input type="radio" name="Q30" value="C"> C) may take several years to become routine</label><label class="mcq-option"><input type="radio" name="Q30" value="D"> D) will never be possible</label></div></li>
+            </ol>
+        </div>
+
+        <!-- SECTION 5: Gapped Text -->
+        <div class="card" id="sec5Card">
+            <div class="card-header"><div class="card-icon">🔗</div><div><div class="card-title">Section 5: Gapped Text Matching (Q31–36)</div><div class="card-subtitle">The unexpected revival of vinyl records</div></div></div>
+            <div class="reading-passage" style="max-height:240px;">
+                <p><strong>The unexpected revival of vinyl records</strong></p>
+                <p>In an age of streaming, the resurgence of vinyl records seems counterintuitive. Yet sales have been climbing for over a decade. <strong>[31]</strong> ______. Audiophiles claim that vinyl produces a warmer, more authentic sound. <strong>[32]</strong> ______. Interestingly, the trend is not limited to older generations. <strong>[33]</strong> ______. Many young people value the physical connection to music and the artwork that comes with a record.</p>
+                <p>Record shops, once considered doomed, are thriving again. <strong>[34]</strong> ______. Some even host listening parties where customers can discover new music together. A further boost has come from limited‑edition releases, which appeal to collectors. <strong>[35]</strong> ______. The industry still faces challenges, however; pressing plants are struggling to keep up with demand. <strong>[36]</strong> ______. Whether vinyl remains a niche or becomes mainstream again, its comeback proves that old technologies can find new life.</p>
+            </div>
+            <div class="options-ref-box">
+                <strong>Sentence Options (A–H):</strong><br>
+                <strong>A.</strong> They argue that digital files can sound flat and lifeless by comparison.<br>
+                <strong>B.</strong> This can mean that popular releases sell out in hours.<br>
+                <strong>C.</strong> A recent survey found that over half of vinyl buyers are under 35.<br>
+                <strong>D.</strong> They often organise live performances by local bands.<br>
+                <strong>E.</strong> What accounts for this unexpected growth?<br>
+                <strong>F.</strong> As a result, delays in production are common.<br>
+                <strong>G.</strong> Some shops have transformed into social spaces offering coffee and events.<br>
+                <strong>H.</strong> Many artists now release their music first on streaming platforms.<br>
+                <em style="color:var(--text-muted);">(One sentence is extra and not needed.)</em>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:6px;">
+                <div class="gap-select-row">Gap <strong>31:</strong> <select data-q="Q31" data-answer="E"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select></div>
+                <div class="gap-select-row">Gap <strong>32:</strong> <select data-q="Q32" data-answer="A"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select></div>
+                <div class="gap-select-row">Gap <strong>33:</strong> <select data-q="Q33" data-answer="C"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select></div>
+                <div class="gap-select-row">Gap <strong>34:</strong> <select data-q="Q34" data-answer="G"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select></div>
+                <div class="gap-select-row">Gap <strong>35:</strong> <select data-q="Q35" data-answer="B"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select></div>
+                <div class="gap-select-row">Gap <strong>36:</strong> <select data-q="Q36" data-answer="F"><option value="">--</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option><option value="H">H</option></select></div>
+            </div>
+            <div class="mini-graph" style="margin:8px 0;">
+                <div class="card-subtitle" style="margin-bottom:3px;">📀 Global Vinyl Record Sales (Millions of Units) — Illustrative Trend</div>
+                <div class="mini-bar-row"><span class="mini-bar-label">2010</span><div class="mini-bar-track"><div class="mini-bar-fill" style="--target-pct:8%;width:8%;"></div></div><span class="mini-bar-val">~3M</span></div>
+                <div class="mini-bar-row"><span class="mini-bar-label">2015</span><div class="mini-bar-track"><div class="mini-bar-fill" style="--target-pct:28%;width:28%;background:linear-gradient(90deg,#005f7d,#35c5de);"></div></div><span class="mini-bar-val">~12M</span></div>
+                <div class="mini-bar-row"><span class="mini-bar-label">2020</span><div class="mini-bar-track"><div class="mini-bar-fill" style="--target-pct:55%;width:55%;background:linear-gradient(90deg,#006d8e,#00bcd4);"></div></div><span class="mini-bar-val">~27M</span></div>
+                <div class="mini-bar-row"><span class="mini-bar-label">2023</span><div class="mini-bar-track"><div class="mini-bar-fill" style="--target-pct:78%;width:78%;background:linear-gradient(90deg,#005f7d,#7cdbf0);"></div></div><span class="mini-bar-val">~43M</span></div>
+            </div>
+        </div>
+
+        <!-- ACTION CARD -->
+        <div class="card" id="actionCard">
+            <div class="flex-between">
+                <span class="text-muted" id="statusText">📋 Complete all 36 questions and click <strong>Submit Exam</strong> when ready.</span>
+                <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                    <button class="btn btn-primary" id="submitBtn" onclick="submitExam()">✅ Submit Exam</button>
+                    <button class="btn btn-download" id="downloadBtn" onclick="downloadWordReport()" style="display:none;">📥 Download Word Report</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- RESULTS OVERLAY -->
+    <div class="results-overlay" id="resultsOverlay">
+        <div class="results-card" id="resultsCard">
+            <div style="font-size:2rem;margin-bottom:2px;">🏆</div>
+            <div class="card-title" style="font-size:0.95rem;">40‑MCQ Quiz Report · Technology & Inventions</div>
+            <div class="results-score" id="resultsScore">0 / 36</div>
+            <div class="results-grade" id="resultsGrade"></div>
+            <div class="results-bar-track"><div class="results-bar-fill" id="resultsBarFill" style="width:0%;"></div></div>
+            <div class="section-breakdown" id="sectionBreakdown"></div>
+            <div class="results-detail" id="resultsDetail"></div>
+            <div class="results-detail text-muted" id="timeStampDetail"></div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:12px;">
+                <button class="btn btn-download" onclick="downloadWordReport()">📥 Download Word Report (.doc)</button>
+                <button class="btn btn-outline" onclick="resetExam()">🔄 Retake Exam</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function() {
+            const TOTAL_TIME_SEC = 1500; // 25 minutes
+            const TOTAL_POINTS = 36;
+
+            // Answer keys
+            const ANSWERS_S1 = { Q1: 'B', Q2: 'C', Q3: 'D', Q4: 'A', Q5: 'A', Q6: 'B', Q7: 'B', Q8: 'D' };
+            const ANSWERS_S2 = { Q9: 'D', Q10: 'B', Q11: 'C', Q12: 'C', Q13: 'B', Q14: 'B', Q15: 'B', Q16: 'B',
+                Q17: 'A', Q18: 'A' };
+            const ANSWERS_S3 = { Q19: 'C', Q20: 'C', Q21: 'B', Q22: 'B', Q23: 'A', Q24: 'C' };
+            const ANSWERS_S4 = { Q25: 'B', Q26: 'C', Q27: 'C', Q28: 'B', Q29: 'B', Q30: 'C' };
+            const ANSWERS_S5 = { Q31: 'E', Q32: 'A', Q33: 'C', Q34: 'G', Q35: 'B', Q36: 'F' };
+            const ALL_ANSWERS = Object.assign({}, ANSWERS_S1, ANSWERS_S2, ANSWERS_S3, ANSWERS_S4, ANSWERS_S5);
+            const TOTAL_S1 = Object.keys(ANSWERS_S1).length;
+            const TOTAL_S2 = Object.keys(ANSWERS_S2).length;
+            const TOTAL_S3 = Object.keys(ANSWERS_S3).length;
+            const TOTAL_S4 = Object.keys(ANSWERS_S4).length;
+            const TOTAL_S5 = Object.keys(ANSWERS_S5).length;
+
+            let timeRemaining = TOTAL_TIME_SEC;
+            let timerInterval = null;
+            let examSubmitted = false;
+            let lastScoreData = null;
+
+            const timerDisplay = document.getElementById('timerDisplay');
+            const timerCircle = document.getElementById('timerCircle');
+            const resultsOverlay = document.getElementById('resultsOverlay');
+            const resultsScore = document.getElementById('resultsScore');
+            const resultsGrade = document.getElementById('resultsGrade');
+            const resultsBarFill = document.getElementById('resultsBarFill');
+            const resultsDetail = document.getElementById('resultsDetail');
+            const timeStampDetail = document.getElementById('timeStampDetail');
+            const sectionBreakdown = document.getElementById('sectionBreakdown');
+            const submitBtn = document.getElementById('submitBtn');
+            const downloadBtn = document.getElementById('downloadBtn');
+            const statusText = document.getElementById('statusText');
+            const progressDots = document.getElementById('progressDots');
+            const studentNameInput = document.getElementById('studentName');
+            const studentClassInput = document.getElementById('studentClass');
+            const studentDateInput = document.getElementById('studentDate');
+
+            if (!studentDateInput.value) {
+                const today = new Date();
+                studentDateInput.value = today.getFullYear() + '-' + String(today.getMonth() + 1).padStart(2, '0') +
+                    '-' + String(today.getDate()).padStart(2, '0');
+            }
+
+            function formatTime(sec) {
+                const m = Math.floor(sec / 60);
+                const s = sec % 60;
+                return String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
+            }
+
+            function updateTimerUI() {
+                timerDisplay.textContent = formatTime(timeRemaining);
+                timerCircle.classList.remove('warning', 'danger');
+                if (timeRemaining <= 60) timerCircle.classList.add('danger');
+                else if (timeRemaining <= 300) timerCircle.classList.add('warning');
+            }
+
+            function countAnswered() {
+                let count = 0;
+                document.querySelectorAll('input[type="radio"]:checked').forEach(() => count++);
+                document.querySelectorAll('select[data-q]').forEach(s => { if (s.value !== '') count++; });
+                return count;
+            }
+
+            function updateProgressDots() {
+                const dots = progressDots.querySelectorAll('.progress-dot');
+                const answered = countAnswered();
+                const pct = TOTAL_POINTS > 0 ? answered / TOTAL_POINTS : 0;
+                dots.forEach((d, i) => {
+                    d.classList.remove('done', 'current');
+                    if (i < Math.floor(pct * dots.length)) d.classList.add('done');
+                });
+                const currentIdx = Math.min(Math.floor(pct * dots.length), dots.length - 1);
+                if (currentIdx >= 0 && !dots[currentIdx].classList.contains('done')) {
+                    dots[currentIdx].classList.add('current');
+                }
+                if (pct >= 1) dots.forEach(d => { d.classList.add('done');
+                    d.classList.remove('current'); });
+            }
+
+            function highlightMcq(radio) {
+                const item = radio.closest('.mcq-item');
+                if (!item) return;
+                item.querySelectorAll('.mcq-option').forEach(opt => opt.classList.remove('selected'));
+                const label = radio.closest('.mcq-option');
+                if (label && radio.checked) label.classList.add('selected');
+                updateProgressDots();
+                updateStatusText();
+            }
+
+            function updateStatusText() {
+                const answered = countAnswered();
+                if (answered >= TOTAL_POINTS && !examSubmitted) {
+                    statusText.innerHTML = '✅ <strong>All questions answered!</strong> Ready to submit.';
+                } else if (!examSubmitted) {
+                    statusText.innerHTML =
+                        '📋 <strong>' + answered + '/' + TOTAL_POINTS + '</strong> items completed. Keep going!';
+                }
+            }
+
+            function calculateScore() {
+                let correctS1 = 0,
+                    correctS2 = 0,
+                    correctS3 = 0,
+                    correctS4 = 0,
+                    correctS5 = 0;
+                const details = [];
+                [ANSWERS_S1, ANSWERS_S2, ANSWERS_S3, ANSWERS_S4].forEach((answerSet, idx) => {
+                    const partLabel = ['S1', 'S2', 'S3', 'S4'][idx];
+                    Object.entries(answerSet).forEach(([qKey, ans]) => {
+                        const radio = document.querySelector(`input[name="${qKey}"]:checked`);
+                        const studentAns = radio ? radio.value : '';
+                        const isCorrect = studentAns === ans;
+                        if (isCorrect) {
+                            if (idx === 0) correctS1++;
+                            if (idx === 1) correctS2++;
+                            if (idx === 2) correctS3++;
+                            if (idx === 3) correctS4++;
+                        }
+                        details.push({ q: qKey, part: partLabel, correct: ans, student: studentAns ||
+                                '(blank)', isCorrect });
+                    });
+                });
+                Object.entries(ANSWERS_S5).forEach(([qKey, ans]) => {
+                    const sel = document.querySelector(`select[data-q="${qKey}"]`);
+                    const studentAns = sel ? sel.value : '';
+                    const isCorrect = studentAns === ans;
+                    if (isCorrect) correctS5++;
+                    details.push({ q: qKey, part: 'S5', correct: ans, student: studentAns || '(blank)',
+                        isCorrect });
+                });
+                return {
+                    correctS1,
+                    correctS2,
+                    correctS3,
+                    correctS4,
+                    correctS5,
+                    totalS1: TOTAL_S1,
+                    totalS2: TOTAL_S2,
+                    totalS3: TOTAL_S3,
+                    totalS4: TOTAL_S4,
+                    totalS5: TOTAL_S5,
+                    totalCorrect: correctS1 + correctS2 + correctS3 + correctS4 + correctS5,
+                    grandTotal: TOTAL_POINTS,
+                    details
+                };
+            }
+
+            function getGrade(pct) {
+                if (pct >= 90) return { grade: '🌟 Outstanding — B2 Mastery!', color: '#20c997' };
+                if (pct >= 75) return { grade: '👍 Strong — B2 Ready', color: '#35c5de' };
+                if (pct >= 60) return { grade: '📘 Good — Approaching B2', color: '#e0b144' };
+                if (pct >= 45) return { grade: '📖 Developing — B1+ Level', color: '#ee8c2c' };
+                return { grade: '🔍 Needs Review — Keep Practising', color: '#e64545' };
+            }
+
+            function submitExam() {
+                if (examSubmitted) return;
+                if (timerInterval) clearInterval(timerInterval);
+                examSubmitted = true;
+                const now = new Date();
+                const timeStampStr = now.toLocaleString('en-GB', { day: '2-digit', month: 'short', year: 'numeric',
+                    hour: '2-digit', minute: '2-digit', second: '2-digit' });
+                const scoreData = calculateScore();
+                lastScoreData = scoreData;
+                const pct = Math.round((scoreData.totalCorrect / scoreData.grandTotal) * 100);
+                const gradeInfo = getGrade(pct);
+
+                resultsScore.textContent = scoreData.totalCorrect + ' / ' + scoreData.grandTotal;
+                resultsGrade.textContent = gradeInfo.grade;
+                resultsGrade.style.color = gradeInfo.color;
+                resultsBarFill.style.width = pct + '%';
+                resultsDetail.innerHTML =
+                    `<strong>S1 Cloze:</strong> ${scoreData.correctS1}/${scoreData.totalS1} | <strong>S2 Grammar:</strong> ${scoreData.correctS2}/${scoreData.totalS2} | <strong>S3 Reading:</strong> ${scoreData.correctS3}/${scoreData.totalS3} | <strong>S4 Reading:</strong> ${scoreData.correctS4}/${scoreData.totalS4} | <strong>S5 Gapped:</strong> ${scoreData.correctS5}/${scoreData.totalS5}`;
+                timeStampDetail.textContent = '📅 Submitted: ' + timeStampStr + ' · ' + pct + '% overall';
+                sectionBreakdown.innerHTML = `
+                    <span class="section-chip ${scoreData.correctS1===scoreData.totalS1?'correct':'incorrect'}">S1: ${scoreData.correctS1}/${scoreData.totalS1}</span>
+                    <span class="section-chip ${scoreData.correctS2===scoreData.totalS2?'correct':'incorrect'}">S2: ${scoreData.correctS2}/${scoreData.totalS2}</span>
+                    <span class="section-chip ${scoreData.correctS3===scoreData.totalS3?'correct':'incorrect'}">S3: ${scoreData.correctS3}/${scoreData.totalS3}</span>
+                    <span class="section-chip ${scoreData.correctS4===scoreData.totalS4?'correct':'incorrect'}">S4: ${scoreData.correctS4}/${scoreData.totalS4}</span>
+                    <span class="section-chip ${scoreData.correctS5===scoreData.totalS5?'correct':'incorrect'}">S5: ${scoreData.correctS5}/${scoreData.totalS5}</span>
+                `;
+                resultsOverlay.classList.add('active');
+                submitBtn.disabled = true;
+                submitBtn.textContent = '✓ Submitted';
+                downloadBtn.style.display = 'inline-flex';
+                statusText.innerHTML =
+                    '✅ <strong>Exam submitted!</strong> Review your results below or download the report.';
+                document.querySelectorAll('input[type="radio"]').forEach(r => r.disabled = true);
+                document.querySelectorAll('select[data-q]').forEach(s => s.disabled = true);
+                updateProgressDots();
+                const dots = progressDots.querySelectorAll('.progress-dot');
+                dots.forEach(d => { d.classList.add('done');
+                    d.classList.remove('current'); });
+                setTimeout(() => { if (lastScoreData) downloadWordReport(true); }, 700);
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+
+            function downloadWordReport(isAuto = false) {
+                if (!lastScoreData) { const sd = calculateScore();
+                    lastScoreData = sd; }
+                const sd = lastScoreData;
+                const pct = Math.round((sd.totalCorrect / sd.grandTotal) * 100);
+                const gradeInfo = getGrade(pct);
+                const studentName = studentNameInput.value.trim() || '(Not provided)';
+                const studentClass = studentClassInput.value.trim() || '(Not provided)';
+                const studentDate = studentDateInput.value || '(Not provided)';
+                const now = new Date();
+                const timeStr = now.toLocaleString('en-GB', { day: '2-digit', month: 'short', year: 'numeric',
+                    hour: '2-digit', minute: '2-digit', second: '2-digit' });
+                let detailRows = '';
+                sd.details.forEach(d => {
+                    const icon = d.isCorrect ? '✅' : '❌';
+                    detailRows +=
+                        `<tr><td>${d.q}</td><td>${d.part}</td><td>${d.student}</td><td>${d.correct}</td><td>${icon}</td></tr>`;
+                });
+                const wordHTML = `
+                <html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
+                <head><meta charset="UTF-8"><title>40‑MCQ Quiz Report - Technology & Inventions</title>
+                <style>
+                    body{font-family:'Times New Roman',Georgia,serif;color:#1a1a2e;margin:40px;line-height:1.6;}
+                    h1{color:#081424;border-bottom:2px solid #009fc4;padding-bottom:6px;font-size:1.4rem;}
+                    h2{color:#0d1e38;font-size:1.1rem;margin-top:16px;}
+                    table{border-collapse:collapse;width:100%;margin:8px 0;}
+                    th{background:#0d1e38;color:#fff;padding:7px 9px;font-size:0.8rem;text-align:left;}
+                    td{border:1px solid #ccc;padding:6px 9px;font-size:0.76rem;}
+                    .score-box{background:#f0f7fa;border:2px solid #009fc4;border-radius:8px;padding:12px 16px;margin:10px 0;text-align:center;}
+                    .score-big{font-size:2.3rem;font-weight:bold;color:#009fc4;}
+                    .grade{font-size:1.1rem;font-weight:bold;margin:5px 0;}
+                    .summary{font-size:0.84rem;color:#444;}
+                    .footer{margin-top:18px;font-size:0.7rem;color:#777;border-top:1px solid #ddd;padding-top:7px;}
+    </style></head>
+    <body>
+        <h1>📋 40‑MCQ Quiz — Exam Report</h1>
+        <p><strong>Theme:</strong> Technology & Inventions | <strong>CEFR Level:</strong> B2 First | <strong>Date:</strong> ${timeStr}</p>
+        <p><strong>Student Name:</strong> ${studentName} &nbsp;|&nbsp; <strong>Class:</strong> ${studentClass} &nbsp;|&nbsp; <strong>Worksheet Date:</strong> ${studentDate}</p>
+        <div class="score-box">
+            <div class="score-big">${sd.totalCorrect} / ${sd.grandTotal}</div>
+            <div class="grade" style="color:${gradeInfo.color};">${gradeInfo.grade}</div>
+            <div class="summary">Overall: ${pct}% &nbsp;|&nbsp; S1: ${sd.correctS1}/${sd.totalS1} &nbsp;|&nbsp; S2: ${sd.correctS2}/${sd.totalS2} &nbsp;|&nbsp; S3: ${sd.correctS3}/${sd.totalS3} &nbsp;|&nbsp; S4: ${sd.correctS4}/${sd.totalS4} &nbsp;|&nbsp; S5: ${sd.correctS5}/${sd.totalS5}</div>
+        </div>
+        <h2>📊 Detailed Answer Breakdown</h2>
+        <table><thead><tr><th>Question</th><th>Section</th><th>Student Answer</th><th>Correct</th><th>✓/✗</th></tr></thead><tbody>${detailRows}</tbody></table>
+        <h2>📝 Answer Key Reference</h2>
+        <p><strong>S1:</strong> 1-B, 2-C, 3-D, 4-A, 5-A, 6-B, 7-B, 8-D</p>
+        <p><strong>S2:</strong> 9-D, 10-B, 11-C, 12-C, 13-B, 14-B, 15-B, 16-B, 17-A, 18-A</p>
+        <p><strong>S3:</strong> 19-C, 20-C, 21-B, 22-B, 23-A, 24-C</p>
+        <p><strong>S4:</strong> 25-B, 26-C, 27-C, 28-B, 29-B, 30-C</p>
+        <p><strong>S5:</strong> 31-E, 32-A, 33-C, 34-G, 35-B, 36-F (Extra: H)</p>
+        <div class="footer">Generated automatically · Killer Month 2 Week 1 · B2 First Skills Assessment</div>
+    </body></html>`;
+    const blob = new Blob(['\ufeff' + wordHTML], { type: 'application/msword' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    const safeName = studentName.replace(/[^a-zA-Z0-9_-]/g, '_').substring(0, 30) || 'Student';
+    a.download =
+    `Quiz_Report_${safeName}_${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}.doc`;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+    if (!isAuto) {
+    const fb = document.createElement('div');
+    fb.textContent = '✅ Word report downloaded!';
+    fb.style.cssText =
+    'position:fixed;bottom:20px;right:20px;background:#20c997;color:#fff;padding:10px 18px;border-radius:20px;z-index:999;font-family:Times New Roman;animation:fadeInUp 0.3s ease-out;';
+    document.body.appendChild(fb);
+    setTimeout(() => fb.remove(), 2500);
+    }
+    }
+
+    function resetExam() {
+    if (timerInterval) clearInterval(timerInterval);
+    timeRemaining = TOTAL_TIME_SEC;
+    examSubmitted = false;
+    lastScoreData = null;
+    updateTimerUI();
+    timerCircle.classList.remove('warning', 'danger');
+    document.querySelectorAll('input[type="radio"]').forEach(r => { r.checked = false;
+    r.disabled = false; });
+    document.querySelectorAll('select[data-q]').forEach(s => { s.value = '';
+    s.disabled = false; });
+    document.querySelectorAll('.mcq-option').forEach(opt => opt.classList.remove('selected'));
+    resultsOverlay.classList.remove('active');
+    submitBtn.disabled = false;
+    submitBtn.textContent = '✅ Submit Exam';
+    downloadBtn.style.display = 'none';
+    statusText.innerHTML = '📋 Complete all 36 questions and click <strong>Submit Exam</strong> when ready.';
+    resultsBarFill.style.width = '0%';
+    sectionBreakdown.innerHTML = '';
+    resultsDetail.textContent = '';
+    timeStampDetail.textContent = '';
+    const dots = progressDots.querySelectorAll('.progress-dot');
+    dots.forEach((d, i) => { d.classList.remove('done', 'current'); if (i === 0) d.classList.add('current'); });
+    updateProgressDots();
+    startTimer();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function startTimer() {
+    if (timerInterval) clearInterval(timerInterval);
+    updateTimerUI();
+    timerInterval = setInterval(() => {
+    timeRemaining--;
+    updateTimerUI();
+    updateProgressDots();
+    updateStatusText();
+    if (timeRemaining <= 0) {
+    clearInterval(timerInterval);
+    timerInterval = null;
+    if (!examSubmitted) submitExam();
+    }
+    }, 1000);
+    }
+
+    document.querySelectorAll('input[type="radio"]').forEach(radio => {
+    radio.addEventListener('change', function() { highlightMcq(this); });
+    });
+    document.querySelectorAll('select[data-q]').forEach(sel => {
+    sel.addEventListener('change', function() { updateProgressDots();
+        updateStatusText(); });
+    });
+    studentNameInput.addEventListener('input', updateStatusText);
+    studentClassInput.addEventListener('input', updateStatusText);
+
+    window.addEventListener('beforeunload', function(e) {
+    if (!examSubmitted && countAnswered() > 0) {
+    e.preventDefault();
+    e.returnValue = 'You have unsaved answers. Are you sure you want to leave?';
+    return e.returnValue;
+    }
+    });
+
+    window.submitExam = submitExam;
+    window.downloadWordReport = function() { downloadWordReport(false); };
+    window.resetExam = resetExam;
+
+    updateTimerUI();
+    updateProgressDots();
+    updateStatusText();
+    startTimer();
+    console.log('🚀 40‑MCQ Quiz | B2 First Exam Ready');
+    console.log('⏱️ Timer: 25 minutes | 📝 Total Points: ' + TOTAL_POINTS);
+    console.log('📥 Word report will auto-download upon submission.');
+    })();
+</script>
+</body>
+</html>
